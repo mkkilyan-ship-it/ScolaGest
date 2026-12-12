@@ -22,8 +22,8 @@ php artisan key:generate
 |---|---|---|
 | 1 | Dépôt et fondamentaux Git/GitHub | Fait |
 | 2 | Branches et workflows de développement | Fait |
-| 3 | Gestion des conflits et historique | À faire |
-| 4 | Revues de code et suivi | À faire |
+| 3 | Gestion des conflits et historique | Fait |
+| 4 | Revues de code et suivi | Fait |
 | 5 | Pipeline CI/CD avec GitHub Actions | À faire |
 | 6 | Contrôles qualité et sécurité | À faire |
 
