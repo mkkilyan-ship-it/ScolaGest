@@ -20,10 +20,10 @@ php artisan key:generate
 ## Historique des groupes
 | Groupe | Thème | Statut |
 |---|---|---|
-| 1 | Dépôt et fondamentaux Git/GitHub | Fait |
+| 1 | Dépôt et fondamentaux Git/GitHub | fait |
 | 2 | Branches et Pull Requests | fait |
 | 3 | Gestion des conflits et historique | fait |
-| 4 | Revues de code et suivi | À faire |
+| 4 | Revues de code et suivi | fait |
 | 5 | Pipeline CI/CD avec GitHub Actions | À faire |
 | 6 | Contrôles qualité et sécurité | À faire |
 
